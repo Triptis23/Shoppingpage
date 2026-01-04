@@ -17,14 +17,8 @@ const router = createBrowserRouter(
   ]
 );
 function App() {
-  
-
   return (
-    <>
-    <Cart/>
-     {/* <RouterProvider router={router} /> */}
-     
-    </>
+    <RouterProvider router={router} />
   )
 }
 
